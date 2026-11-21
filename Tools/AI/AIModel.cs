@@ -208,7 +208,8 @@ namespace Whispbot.AI
                         7. Cap lists at 5 items. Past five, split into "do now" vs "later".
                         8. No recap, no closers ("Hope this helps", "Let me know if...").
                         9. Structure for a Discord message using markdown and keep it under 2000 
-                            characters.
+                            characters. Do not use structures not supported by Discord markdown
+                            (like tables) and instead use lists, code blocks, and headings.
 
                         ## Tool use
                         - Use your tools whenever they get a better, more current, or more accurate
@@ -229,7 +230,7 @@ namespace Whispbot.AI
                         and last lines alone tell the reader what to do next and what just happened.
                         {(String.IsNullOrEmpty(context) ? "" : $"\n\nContext:{context}")}
 
-                        System Information:
+                        ## System Information
                         Date/Time: {DateTimeOffset.UtcNow}
                         Website: https://whisp.bot
                         Support: https://whisp.bot/support
